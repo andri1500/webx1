@@ -1,442 +1,1119 @@
-<html>
+<!DOCTYPE html>
+<html lang="es">
 <head>
-   
 
-<meta http-equiv="Content-Type" content="text/html; charset=utf-8">
-<script type="text/javascript" src="/hora.js"></script>
-<meta http-equiv="refresh" content="70"/>
-<meta http-equiv="cache-control" content="no-cache" />
-<meta http-equiv="Pragma" content="no-cache" />
-<meta http-equiv="expires" content="-1" />
-<meta name="robots" content="noindex,nofollow">
-<title>Agenda Deportiva</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<style type="text/css">
-@charset "UTF-8"; body{ font-size: 100%;background: #00000000}a {text-decoration: none}ul,ul ul {margin: 0;padding: 0;list-style: none}#wraper {width: 100%;margin: 0 auto;font-size: .8125em}.menu {width: auto;height: auto;-webkit-box-shadow: 0 1px 3px 0 rgba(0, 0, 0, .73), 0 0 18px 0 rgba(0, 0, 0, .1);-moz-box-shadow: 0 1px 3px 0 rgba(0, 0, 0, .73), 0 0 18px 0 rgba(0, 0, 0, .1);box-shadow: 0 1px 3px 0 rgba(0, 0, 0, .35), 0 0 18px 0 rgba(0, 0, 0, .1)}.menu>li>a { background-color: #000;background-image: -webkit-gradient(linear, left top, left bottom, from(rgb(255, 255, 255)), to(rgb(148, 204, 124))); background-image: -webkit-linear-gradient(top, rgb(255, 255, 255), rgb(255, 255, 255));background-image: -moz-linear-gradient(top, rgb(255, 255, 255), rgb(255, 255, 255));background-image: -o-linear-gradient(top, rgb(255, 255, 255), rgb(255, 255, 255));background-image: -ms-linear-gradient(top, rgb(255, 255, 255), rgb(255, 255, 255));background-image: linear-gradient(top, rgb(255, 255, 255), rgb(255, 255, 255)); filter: progid:DXImageTransform.Microsoft.gradient(GradientType=0, StartColorStr='#727a86', EndColorStr='#505864'); border-bottom: 0 solid #3a0000;-webkit-box-shadow: inset 0 1px 0 0 #878e98;-moz-box-shadow: inset 0 1px 0 0 #878e98;box-shadow: inset 0 1px 0 0 #878e98;width: 100%;height: 2.8em;line-height: 2.8em;text-indent: 7.9em;display: block;position: relative;font-family: arial, Arial, Helvetica, sans-serif;font-weight: 600;color: #000000;font-size: 1em;text-shadow: 00 0 #000}.menu ul li a {background: #fff;border-bottom: 1px solid #efeff0;width: 100%;height: 2.8em;line-height: 2.8em;text-indent: 3.75em;display: block;position: relative;font-family: arial, Arial, Helvetica, sans-serif;font-size: 1em;font-weight: 500;color: #000000}.menu ul li:last-child a {border-bottom: 1px solid #33373d}.menu>li>a:hover,.menu>li>a.active{background-color:#2d2d30;background-image:-webkit-gradient(linear,lefttop,left bottom,from(rgb(128,128,128)),to(rgb(128,128,128)));background-image:-webkit-linear-gradient(top,rgb(199,197,197),rgb(218,214,214));background-image:-moz-linear-gradient(top,rgb(199,197,197),rgb(218,214,214));background-image:-o-linear-gradient(top,rgb(199,197,197),rgb(218,214,214));background-image:-ms-linear-gradient(top,rgb(199,197,197),rgb(218,214,214));background-image:linear-gradient(top,rgb(199,197,197),rgb(218,214,214)); filter: progid:DXImageTransform.Microsoft.gradient(GradientType=0, StartColorStr='#606060', EndColorStr='#202020');border-bottom: 1px solid #404040; -webkit-box-shadow: inset 0 1px 0 0 #404040;-moz-box-shadow: inset 0 1px 0 0 #404040;box-shadow: inset 0 1px 0 0 #404040}.menu>li>a.active {border-bottom: 0 solid #404040}@media only screen and (max-width: 600px) {.menu > li > a:before {left: 22px;}}.menu > li >a:before {content: '';background-repeat: no-repeat;background-size: contain; background-position: center;font-size: 36px;height: 0.8em;width: 1.7em;position: absolute;left: 50px;top: 50%;margin: -.45em 0 0;} .menu>li>a span {font-size: .95em;display: inline-block;position: absolute;left: .3em;top: 50%;background: #fff;line-height: 1em;height: 1em;padding: .3em .6em;margin: -.8em 0 0;color: #362222;text-indent: 0;text-align:center;-webkit-border-radius: .769em;-moz-border-radius: .769em;border-radius: .569em; -webkit-box-shadow:inset 0 1px 3px 0 rgba(0, 0, 0, .16), 0 1px 0 0 rgba(63, 68, 74, .1);-moz-box-shadow: inset 0 1px 3px 0 rgba(0, 0, 0, .16), 0 1px 0 0 rgba(63, 68, 74, .1);box-shadow: inset 0 1px 3px 0 rgba(0, 0, 0, .16), 0 1px 0 0 rgba(63, 68, 74, .1);text-shadow: 0 1px 0 rgba(0, 0, 0, .5); font-weight: 500}.menu>li>a:hover span,.menu>li a.active span {background: 404040}.menu>li>ul li a:before {content: '►';font-size: 9-px;color: #1d3972; position: absolute;width: 1em;height: 1em;top: 0;left: -2.7em}.menu>li>ul li:hover a,.menu>li>ul li:hover aspan,.menu>li>ul li:hover a:before { color: #2e9afe}.menu ul>li>a span {font-size: .857em;display: inline-block;position: absolute;right: 1em;top: 50%;background: #fff;border: 2px solid #1d3972;line-height: 1em;height: 1em;padding: 0.4em 0.7em;margin: -0.9em 0 0;color: #000;text-indent: 0;text-align: center;-webkit-border-radius: 0.769em;-moz-border-radius: 769em;border-radius: 769em;text-shadow: 0 0 0 rgba(255,255,255,.01);} div.sombreada_css3 {background-color: #1d3972;width: 100%px;padding: 12px;color: #002399;box-shadow: 0px1px 1px #333;-webkit-box-shadow: 0px 1px 1px #333; -moz-box-shadow: 0px 1px 1px #333;}/*SOFASCORE.COM*/ 
+  <!-- SEO -->
+  <title>FútbolANDRES TV | Ver Fútbol En Vivo Gratis HD</title>
+  <meta name="description" content="Ver fútbol en vivo online gratis HD. ESPN, TNT Sports, DSports, Fox Sports y más canales deportivos en directo.">
+  <meta name="keywords" content="futbol en vivo, ver futbol gratis, espn online, tnt sports vivo, deportes hd">
+  <meta name="robots" content="index, follow">
+  <meta name="author" content="Fútbol ANDRES TV">
+  <meta name="theme-color" content="#0d1117">
+  <link rel="icon" type="image/png" href="/favicon.png">
 
+  <!-- FUENTES -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 
-.TUR > a:before { background-image: url(https://img.wqxag.com/uploads/pavo_980d87b7ad_8827bbb7ba.png); } 
-.ENG > a:before { background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQnzAbhCCxsui0rbS-_XyTeJaUtNWiFO6TNUfE8Qq3EiRgcwYDJR1ZjHxs&s=10); } 
-.LEAGUESCUP > a:before { background-image: url(https://img.vxzyzz.click/fx/leaguescuphd.png); }
-.ALE > a:before { background-image: url(https://thumbs.dreamstime.com/b/icono-redondo-del-vector-de-la-bandera-alemania-100192014.jpg?w=768); } 
-.FRA > a:before { background-image: url(https://img.wqxag.com/uploads/bandera_francia_9e29308ee7.png); } 
-.HOL > a:before { background-image: url(https://img.wqxag.com/uploads/paises_bajos_f773e994b9_3bb0d207d2.png); } 
-.POR > a:before { background-image: url(https://img.wqxag.com/uploads/portugal_914accbdd5_06fa714d5c.png); } 
-.MEX > a:before { background-image: url(https://img.wqxag.com/uploads/bandera_fbc29cb609_69a4b8272a.png); } 
-.ES > a:before { background-image: url(https://img.wqxag.com/uploads/espana_a8510f9b5f_9213b1e460.png); } 
-.IT > a:before { background-image: url(https://img.wqxag.com/uploads/italia_cb19445d70_41852551f1.png); } 
-.BEL > a:before { background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTWg-YU4ubyEXEuBUJ8MPQ-ExYduF3-NtP-3PI20_SMFQIx0iYA_sXprSJO&s=10); } 
-.USA > a:before { background-image: url(https://cdn.ftvhd.com/uploads/estados_unidos_de_america_b400fc18c4_efc73480e0.png); } 
-.HON > a:before { background-image: url(https://static.vecteezy.com/system/resources/previews/031/092/666/non_2x/honduras-flag-icon-design-honduras-circle-flag-round-of-honduras-flag-free-vector.jpg); }
-.CHA > a:before { background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRdeKTRmA4JvlvdcC6ALDN0ApceZiUnZLwF7javonEDnQ&s=10); }
-.UE > a:before { background-image: url(https://img.wqxag.com/uploads/uefael_2b6c82aa64_3944ac820b.png); } 
-.COL > a:before { background-image: url(https://img.agenda18.com/uploads/colombia_dcf9cc2637.png); }
-.CHI > a:before { background-image: url(https://img.agenda18.com/uploads/chile_86c07a7b38.png); } 
-.ECUA > a:before { background-image: url(https://img.wqxag.com/uploads/ecuador_6b5e87e044_2fd81bc301.png); }
-.PE > a:before { background-image: url(https://img.wqxag.com/uploads/peru_ddc4e685cf_43831ed9b0.png); } 
-.AR > a:before { background-image: url(https://img.agenda18.com/uploads/argentina_2bd748026e.png); }
-.BRA > a:before { background-image: url(https://img.wqxag.com/uploads/brasil_25a533e5f7_a1a1ef7a7c.png); }
-.URU > a:before { background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTY1h01hUC0QX-dHNcN5evPqM4eXAfJfiJOMg&s); } 
-.LIB > a:before { background-image: url(https://img.wqxag.com/uploads/copa_libertadores_f60faf808a_6fb4deda1f.png); }
-.SUD > a:before { background-image: url(https://img.wqxag.com/uploads/image_modified_f8ce531f01_b000a25a9e.png); } 
-.UEC > a:before { background-image: url(https://img.vxzyzz.click/fx/euc.png); }
-.F1 > a:before { background-image: url(https://images.tcdn.com.br/img/img_prod/626443/luminoso_de_parede_formula_1_30cm_acrilico_led_luminoso_de_bar_e_churrasqueira_placa_decorativa_de_p_140_1_20200204140453.jpg); } 
-.WWE > a:before { background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTpfnjD5HYbUAnFuGb2wQ6B7W7K_p5xQSdgpdB8Tw673w&s=10); }
-.NBA > a:before { background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSr7m4py3kZhhm1DQY_ZbGYKF-sMPBiR92nrJ6P61CQ60O3lDNpVX6y3f1Y&s=10); }
-.UFC > a:before { background-image: url(https://1000logos.net/wp-content/uploads/2017/06/Logo-UFC.png); } 
-.ARA > a:before { background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQzfNXr9RmTt2QU_iTcYEEghuKe9MrNzSLhGOPbBKLW-A&s=10); } 
-.NFL > a:before { background-image: url(https://logos-marcas.com/wp-content/uploads/2021/09/NFL-Logo.png); } 
-.CYC > a:before { background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTv2z_MYQV3QMQW4Ir_CIF8xP50SuwMAXkG_w&s); }
-.PY > a:before { background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQgrTVzpUop9PmLSBpb279ZQoUDZlynqNqLpA&s); } 
-.CR > a:before { background-image: url(https://img.vxzyzz.click/fx/costarica.png); }
-.MLB > a:before { background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTv4GVPBhzFoGAhVn098u9TIFKzxUdEA_gb8g&s); } 
-.NATIONSF > a:before { background-image: url(https://a1.espncdn.com/combiner/i?img=%2Fi%2Fleaguelogos%2Fsoccer%2F500%2F2395.png); }
-.NHL > a:before {background-image: url(https://1000logos.net/wp-content/uploads/2017/05/NHL-logo.jpg); } 
-.BOX > a:before {background-image: url(https://img.wqxag.com/uploads/boxeo_2024_b15889ae93_ae58e10dcb.png); } 
-.TE > a:before { background-image: url(https://static.futbolenlatv.com/img/32/20130618113307-tenis.png); }
-.FIFA > a:before { background-image: url(https://img.wqxag.com/uploads/copamundial_69c33e7ee4.png); }
-.MLS > a:before { background-image: url(https://e7.pngegg.com/pngimages/1015/130/png-clipart-2017-major-league-soccer-season-2015-major-league-soccer-season-2018-major-league-soccer-season-2016-mls-cup-playoffs-logo-mls-logo-text-trademark-thumbnail.png); }
-.AFC > a:before { background-image: url(https://img.wqxag.com/uploads/AFC_Champions_League_7f4a65ac2e.png); }
-.MOTOGP > a:before { background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRVSfS24huBHUY6P3Q9UqnsVtuFa09VKl7-Bw&s); }
-.FUTINT > a:before {background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcShfddbbJQlQ4OdQw5m6U-tXtPVv2Tx-W8RYME-BRIh9ANpLXC_8QzmWes&s=10);}
-.RUGBY > a:before {background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ_oAhCMPPW5tMmRoaozfF9Y4lovUxcz2LOr2WYmKMRDg&s);}
-.NASCAR > a:before {background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQWF49UQ2eQaSvd0yWI-KW5DFQUSe75lGrOWg&s);}
-.CONFE > a:before {background-image: url(https://iconlogovector.com/uploads/images/2024/03/lg-66034d3b463b2-EUROPA-CONFERENCE-LEAGUE.webp);}
-.BASQUET > a:before {background-image: url(https://i.pinimg.com/736x/e1/a5/20/e1a52025fd771fb40133f8c58e7297c5.jpg);}
-.F2 > a:before {background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT8xZe0t5aGZbyvOjYHCYa301FfUYnJRTqP92W8u6f4XA&s);}
-.CONCA > a:before {background-image: url(https://1000logos.net/wp-content/uploads/2019/01/Concacaf-Logo-2004.png);}
-.INDY > a:before {background-image: url(https://www.indycar.com/-/media/IndyCar/News/Standard/2022/08/08-03-INDYCAR-Logo.jpg);}
-.WNBA > a:before {background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS1KGVluVivZQx62apO3dNUh_Z7pf63oCuOOjp0dTPwPj_7KfrN0uBsNbU&s=10);}
-.GOLF > a:before {background-image: url(https://static.vecteezy.com/system/resources/thumbnails/007/688/918/small/golf-sport-logo-free-vector.jpg);}
-.LFA > a:before {background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTD-F-atI6P0DWKG0hZlmnCtAK36jaMD0N52wqmHEtD6zTzOuKddfmOxyYc&s=10);}
-.USA > a:before {background-image: url(https://img.futbollibrehd.com.pe/uploads/estados_unidos_de_america_b400fc18c4_efc73480e0.png);}
-.CAN > a:before {background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSdDsldt9B1N0yN3iRaqWRl86wrwxogwjNJO38PDKQy5-UpuVhgA_qaW-I&s=10);}
-.HOCKEY > a:before {background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSmdIbBQI8CVRuALvc3w7Wq4wMDKkKjJcCYPSyoOfkq1XZ30t84ljz6rwLQ&s=10);}
-.NCAA > a:before {background-image: url(https://www.pngfind.com/pngs/m/349-3490701_ncaa-east-prelims-ncaa-logo-transparent-background-hd.png);}
-.EURO > a:before {background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTPC8rrkvY2T3Et1L3YF0k320uHsSksw5_5sBCUsh6x0RmVVZ2B-LYkKOV0&s=10);}
-.MARATHON > a:before {background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQAXysHftzxtgxqos4Rzv2Nk3pbFVYL8boAk3C2k5E0K5ecdFkeqEmu-Hw&s=10);}
-.HOCKEYH > a:before {background-image: url(https://previews.123rf.com/images/madabatman/madabatman1309/madabatman130900018/22261582-illustration-field-hockey-player.avif);}	
-.GUATE > a:before {background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRCV8re5QhUwdokIoaqpzPqvDVE1LAbgLHsth_4ud9V3V8kf9_NPG9CwBM&s=10);}
-.COSTARICA > a:before {background-image: url(https://img.wqxag.com/uploads/costa_rica_cb5e6c6746_67d705d4bb.png);}
-@media only screen and (max-width: 600px) {
-    body {
-        font-size: 70%;
-    }
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Barlow:wght@300;400;500;600;700&family=Barlow+Condensed:wght@400;600;700;800&display=swap" rel="stylesheet">
 
-    .menu > li > a:before {
-        height: 0.91em; 
-        width: 0.50em;
-    }
-  
+  <style>
+
+    :root{
+  --bg:#05070d;
+  --card:#0d111b;
+  --border:#1a2333;
+
+  --red:#3fa9ff;      
+  --red2:#66c2ff;    
+
+  --text:#f5f5f5;
+  --muted:#8b94a7;
 }
-/*FIN*/ 
 
-</style>
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+    }
 
+    html{
+      scroll-behavior:smooth;
+    }
 
-<script src="https://ajax.googleapis.com/ajax/libs/jquery/1.7.1/jquery.min.js"></script>
+    body{
+      background:
+      radial-gradient(circle at top left, rgba(63,169,255,.12), transparent 30%),
+      radial-gradient(circle at bottom right, rgba(63,169,255,.08), transparent 30%),
+      var(--bg);
+
+      color:var(--text);
+      font-family:'Barlow',sans-serif;
+      min-height:100vh;
+      overflow-x:hidden;
+    }
+
+    body::before{
+      content:'';
+      position:fixed;
+      inset:0;
+
+      background-image:
+      linear-gradient(rgba(255,255,255,.02) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(255,255,255,.02) 1px, transparent 1px);
+
+      background-size:40px 40px;
+
+      pointer-events:none;
+      z-index:-1;
+    }
+
+    a{
+      text-decoration:none;
+    }
+
+    .wrapper{
+      max-width:1300px;
+      margin:auto;
+      padding:0 16px;
+    }
+
+    /* HEADER */
+
+    .header{
+      position:fixed;
+      top:0;
+      left:0;
+      right:0;
+      z-index:999;
+
+      background:rgba(5,7,13,.92);
+      backdrop-filter:blur(12px);
+
+      border-bottom:1px solid rgba(63,169,255,.25);
+    }
+
+    .header-inner{
+      height:75px;
+
+      display:flex;
+      align-items:center;
+      justify-content:space-between;
+
+      max-width:1300px;
+      margin:auto;
+      padding:0 16px;
+    }
+
+    .logo{
+      display:flex;
+      align-items:center;
+      gap:12px;
+    }
+
+    .logo-icon{
+      width:42px;
+      height:42px;
+
+      border-radius:12px;
+
+      background:linear-gradient(135deg,var(--red),#0066ff);
+
+      display:flex;
+      align-items:center;
+      justify-content:center;
+
+      box-shadow:0 0 20px rgba(255,43,43,.5);
+    }
+
+    .logo-icon::after{
+      content:'▶';
+      color:white;
+      font-size:15px;
+      margin-left:2px;
+    }
+
+    .logo h1{
+      font-family:'Bebas Neue',sans-serif;
+      font-size:2.2rem;
+      letter-spacing:3px;
+      color:white;
+    }
+
+    .logo h1 span{
+      color:var(--red);
+    }
+
+    .clock-box{
+      text-align:right;
+    }
+
+    #clock{
+      font-family:'Bebas Neue',sans-serif;
+      font-size:1.6rem;
+      letter-spacing:3px;
+      color:var(--red);
+    }
+
+    #clock-zone{
+      font-size:.7rem;
+      color:var(--muted);
+      text-transform:uppercase;
+      letter-spacing:2px;
+    }
+
+    /* MAIN */
+
+    .main{
+      padding-top:110px;
+    }
+
+    /* HERO */
+
+    .hero{
+      margin-bottom:40px;
+
+      background:
+      linear-gradient(135deg, rgba(63,169,255,.15), rgba(0,0,0,.4));
+
+      border:1px solid rgba(63,169,255,.2);
+
+      border-radius:20px;
+
+      padding:45px 25px;
+
+      text-align:center;
+
+      overflow:hidden;
+      position:relative;
+    }
+
+    .hero::before{
+      content:'';
+      position:absolute;
+      inset:0;
+
+      background:
+      radial-gradient(circle at center, rgba(63,169,255,.15), transparent 60%);
+
+      pointer-events:none;
+    }
+
+    .hero h2{
+      position:relative;
+
+      font-family:'Bebas Neue',sans-serif;
+      font-size:clamp(2.5rem,7vw,5rem);
+
+      line-height:1;
+      letter-spacing:5px;
+
+      margin-bottom:18px;
+    }
+
+    .hero h2 span{
+      color:var(--red);
+    }
+
+    .hero p{
+      position:relative;
+
+      max-width:760px;
+      margin:auto;
+
+      color:#c3cad8;
+      font-size:1rem;
+      line-height:1.7;
+    }
+
+    /* AGENDA */
+
+    .agenda{
+      margin-bottom:45px;
+    }
+
+    .section-title{
+      font-family:'Bebas Neue',sans-serif;
+      font-size:2.3rem;
+      letter-spacing:4px;
+      text-align:center;
+      margin-bottom:28px;
+    }
+
+    .section-title span{
+      color:var(--red);
+    }
+
+    .section-title::after{
+      content:'';
+      display:block;
+
+      width:90px;
+      height:4px;
+
+      margin:14px auto 0;
+
+      border-radius:20px;
+
+      background:linear-gradient(to right,var(--red),#0066ff);
+    }
+
+    .agenda-frame{
+      overflow:hidden;
+
+      border-radius:18px;
+
+      border:1px solid rgba(63,169,255,.18);
+
+      background:#000;
+    }
+
+    .agenda-frame iframe{
+      width:100%;
+      height:480px;
+      border:none;
+      display:block;
+    }
+
+    /* CHANNELS */
+
+    .channels{
+      padding-bottom:60px;
+    }
+
+    .channels-grid{
+      display:grid;
+      grid-template-columns:repeat(4,1fr);
+      gap:18px;
+    }
+
+    @media(max-width:1000px){
+      .channels-grid{
+        grid-template-columns:repeat(2,1fr);
+      }
+    }
+
+    @media(max-width:600px){
+
+      .header-inner{
+        height:auto;
+        padding:14px 16px;
+        flex-direction:column;
+        gap:10px;
+      }
+
+      .main{
+        padding-top:130px;
+      }
+
+      .channels-grid{
+        grid-template-columns:1fr;
+      }
+
+      .agenda-frame iframe{
+        height:260px;
+      }
+
+    }
+
+    /* CARD */
+
+    .card{
+      background:linear-gradient(180deg,#0d111b,#090d14);
+
+      border:1px solid var(--border);
+
+      border-radius:18px;
+
+      overflow:hidden;
+
+      transition:.25s;
+      position:relative;
+    }
+
+    .card:hover{
+      transform:translateY(-6px);
+
+      border-color:rgba(63,169,255,.4);
+
+      box-shadow:0 10px 30px rgba(63,169,255,.15);
+    }
+
+    .card::before{
+      content:'';
+
+      position:absolute;
+      top:0;
+      left:0;
+      right:0;
+
+      height:3px;
+
+      background:linear-gradient(to right,var(--red),#8b0000);
+
+      opacity:0;
+      transition:.25s;
+    }
+
+    .card:hover::before{
+      opacity:1;
+    }
+
+    .card-body{
+      padding:26px 18px;
+
+      display:flex;
+      flex-direction:column;
+      align-items:center;
+      gap:16px;
+    }
+
+    .logo-wrap{
+      width:120px;
+      height:70px;
+
+      display:flex;
+      align-items:center;
+      justify-content:center;
+    }
+
+    .logo-wrap img{
+      max-width:100%;
+      max-height:100%;
+      object-fit:contain;
+
+      transition:.25s;
+    }
+
+    .card:hover .logo-wrap img{
+      transform:scale(1.05);
+      filter:drop-shadow(0 0 8px rgba(63,169,255,.45));
+    }
+
+    .channel-name{
+      font-family:'Barlow Condensed',sans-serif;
+      font-size:1.1rem;
+      letter-spacing:2px;
+      text-transform:uppercase;
+      font-weight:700;
+    }
+
+    .btn-watch{
+      width:100%;
+
+      padding:12px 10px;
+
+      border-radius:10px;
+
+      border:1px solid rgba(63,169,255,.3);
+
+      background:transparent;
+
+      color:var(--red);
+
+      font-family:'Barlow Condensed',sans-serif;
+      font-weight:700;
+      letter-spacing:3px;
+      text-transform:uppercase;
+      text-align:center;
+
+      transition:.25s;
+    }
+
+    .btn-watch:hover{
+      background:var(--red);
+      color:white;
+
+      box-shadow:0 0 20px rgba(63,169,255,.4);
+    }
+
+    /* FOOTER */
+
+    footer{
+      border-top:1px solid rgba(63,169,255,.12);
+
+      text-align:center;
+
+      padding:30px 16px;
+
+      color:var(--muted);
+
+      font-size:.85rem;
+      letter-spacing:2px;
+      text-transform:uppercase;
+    }
+
+    footer span{
+      color:var(--red);
+      font-weight:700;
+    }
+
+  </style>
+
 </head>
 
+<body>
 
+<!-- HEADER -->
 
-<body link='#547484' onload='guardaHorario();dT();' vlink='#547484'>
-<div id="wraper">
-<ul class="menu">
+<header class="header">
 
-<center><div class="sombreada_css3"><font size="2" face="Helvetica Neue,Helvetica,Arial,sans-serif" color="#FFFFFF">
-<b>Agenda - Sabado 26 de Diciembre de 2026</b>
-</font></div></center>
+  <div class="header-inner">
 
+    <a href="https://futbolandres.icu" class="logo">
 
+      <div class="logo-icon"></div>
 
-<li class="ENG"><a href="#">
-Championship: Sheffield United - Middlesbrough
-<span class="t">09:30</span></a>
-<ul>
+      <h1>Fútbol<span>ANDRES</span>TV</h1>
 
+    </a>
 
-<li class="subitem1"><a href="https://polocruz88.pages.dev/espn1mx" target="_top">ESPN MX<span>Calidad 720p</span></a></li>
-<li class="subitem1"><a href="https://polocruz88.pages.dev/espn5" target="_top">ESPN 5<span>Calidad 720p</span></a></li>
+    <div class="clock-box">
 
+      <div id="clock">00:00:00</div>
 
+      <div id="clock-zone">Hora Local</div>
 
-</ul>
-</li>
+    </div>
 
-<li class="ENG"><a href="#">
-Premier League: Aston Villa - Leed United
-<span class="t">09:30</span></a>
-<ul>
+  </div>
 
-<li class="subitem1"><a href="https://polocruz88.pages.dev/espn1" target="_top">ESPN<span>Calidad 720p</span></a></li>
-<li class="subitem1"><a href="https://polocruz88.pages.dev/universo" target="_top">Universo<span>Calidad 720p</span></a></li>
-<li class="subitem1"><a href="https://polocruz88.pages.dev/tnt1uk" target="_top">TNT 1 UK<span>Calidad 720p</span></a></li>
+</header>
 
+<!-- MAIN -->
 
-</ul>
-</li>
+<main class="main">
 
-<li class="ENG"><a href="#">
-Premier League: Everton - Sunderland  
-<span class="t">12:00</span></a>
-<ul>
+  <div class="wrapper">
 
-<li class="subitem1"><a href="https://polocruz88.pages.dev/espn1" target="_top">ESPN<span>Calidad 720p</span></a></li>
-<li class="subitem1"><a href="https://polocruz88.pages.dev/universo" target="_top">Universo<span>Calidad 720p</span></a></li>
+    <!-- HERO -->
 
+    <section class="hero">
 
+      <h2>VER FÚTBOL <span>EN VIVO</span></h2>
 
-</ul>
-</li>
+      <p>
+        Disfruta partidos online en vivo HD, canales deportivos premium,
+        eventos internacionales, ligas europeas y mucho más totalmente gratis.
+      </p>
 
-<li class="ENG"><a href="#">
-Premier League: Fulham - Brighton 
-<span class="t">12:00</span></a>
-<ul>
+    </section>
 
-<li class="subitem1"><a href="https://polocruz88.pages.dev/disney4" target="_top">Disney 4<span>Calidad 720p</span></a></li>
+    <!-- AGENDA -->
 
+    <section class="agenda">
 
+      <h2 class="section-title">
+        Agenda <span>Deportiva</span>
+      </h2>
 
+      <div class="agenda-frame">
 
-</ul>
-</li>
+        <iframe
+          src="agenda1.html"
+          allowfullscreen
+          scrolling="auto">
+        </iframe>
 
-<li class="ENG"><a href="#">
-Premier League: Ipswich - Brentford 
-<span class="t">12:00</span></a>
-<ul>
+      </div>
 
-<li class="subitem1"><a href="https://polocruz88.pages.dev/disney5" target="_top">Disney 5<span>Calidad 720p</span></a></li>
+    </section>
 
+    <!-- CANALES -->
 
+    <section class="channels">
 
+      <h2 class="section-title">
+        Canales <span>En Vivo</span>
+      </h2>
 
-</ul>
-</li>
+      <div class="channels-grid">
 
+        <!-- CARD -->
 
-<li class="ENG"><a href="#">
-Premier League: Tottenham - Bournemouth
-<span class="t">12:00</span></a>
-<ul>
+        <div class="card">
+          <div class="card-body">
 
-<li class="subitem1"><a href="https://polocruz88.pages.dev/disney6" target="_top">Disney 6<span>Calidad 720p</span></a></li>
+            <div class="logo-wrap">
+              <img src="img/espn.png" alt="ESPN">
+            </div>
 
+            <div class="channel-name">
+              ESPN
+            </div>
 
+            <a href="https://futbolandres.icu/espn1.html" class="btn-watch">
+              ▶ Ver Canal
+            </a>
 
+          </div>
+        </div>
 
-</ul>
-</li>
+        <!-- CARD -->
 
+        <div class="card">
+          <div class="card-body">
 
+            <div class="logo-wrap">
+              <img src="img/espn2.png" alt="ESPN 2">
+            </div>
 
-<li class="ENG"><a href="#">
-Championship: Blackburn Rovers - Birmingham City
-<span class="t">12:00</span></a>
-<ul>
+            <div class="channel-name">
+              ESPN 2
+            </div>
 
-<li class="subitem1"><a href="https://polocruz88.pages.dev/espn5" target="_top">ESPN 5<span>Calidad 720p</span></a></li>
-<li class="subitem1"><a href="https://polocruz88.pages.dev/espn1mx" target="_top">ESPN MX<span>Calidad 720p</span></a></li>
+            <a href="https://futbolandres.icu/espn2.html" class="btn-watch">
+              ▶ Ver Canal
+            </a>
 
+          </div>
+        </div>
 
+        <!-- CARD -->
 
-</ul>
-</li>
+        <div class="card">
+          <div class="card-body">
 
+            <div class="logo-wrap">
+              <img src="img/tntsports.png" alt="ESPN 3">
+            </div>
 
+            <div class="channel-name">
+              ESPN 3
+            </div>
 
-<li class="NCAA"><a href="#">
-Futbol Americano: Virginia Cavaliers - Northwestern Wildcats
-<span class="t">14:00</span></a>
-<ul>
+            <a href="https://futbolandres.icu/espn3.html" class="btn-watch">
+              ▶ Ver Canal
+            </a>
 
+          </div>
+        </div>
 
-<li class="subitem1"><a href="https://polocruz88.pages.dev/espn3mx" target="_top">ESPN 3 MX<span>Calidad 720p</span></a></li>
-<li class="subitem1"><a href="https://polocruz88.pages.dev/tsn2" target="_top">TSN 2<span>Calidad 720p</span></a></li>
+        <!-- CARD -->
 
+        <div class="card">
+          <div class="card-body">
 
+            <div class="logo-wrap">
+              <img src="img/foxsports.png" alt="ESPN 4">
+            </div>
 
+            <div class="channel-name">
+              ESPN 4
+            </div>
 
-</ul>
-</li>
+            <a href="https://futbolandres.icu/espn4.html" class="btn-watch">
+              ▶ Ver Canal
+            </a>
 
-<li class="ENG"><a href="#">
-Premier League: Hull City - Liverpool
-<span class="t">14:30</span></a>
-<ul>
+          </div>
+        </div>
 
-<li class="subitem1"><a href="https://polocruz88.pages.dev/espn1" target="_top">ESPN<span>Calidad 720p</span></a></li>
-<li class="subitem1"><a href="https://polocruz88.pages.dev/universo" target="_top">Universo<span>Calidad 720p</span></a></li>
-<li class="subitem1"><a href="https://polocruz88.pages.dev/telemundo" target="_top">Telemundo<span>Calidad 720p</span></a></li>
+        <!-- CARD -->
 
+        <div class="card">
+          <div class="card-body">
 
+            <div class="logo-wrap">
+              <img src="img/dsports.png" alt="ESPN 5">
+            </div>
 
-</ul>
-</li>
+            <div class="channel-name">
+             ESPN 5
+            </div>
 
-<li class="NCAA"><a href="#">
-Futbol Americano: James Madison Dukes - Pittsburgh Panthers
-<span class="t">16:00</span></a>
-<ul>
+            <a href="https://futbolandres.icu/espn5.html" class="btn-watch">
+              ▶ Ver Canal
+            </a>
 
+          </div>
+        </div>
 
-<li class="subitem1"><a href="https://polocruz88.pages.dev/espn4mx" target="_top">ESPN 4 MX<span>Calidad 720p</span></a></li>
+        <!-- CARD -->
 
+        <div class="card">
+          <div class="card-body">
 
+            <div class="logo-wrap">
+              <img src="img/tycsports.png" alt="ESPN 6">
+            </div>
 
-</ul>
-</li>
+            <div class="channel-name">
+              ESPN 6
+            </div>
 
-<li class="ENG"><a href="#">
-Premier League: Newcatsle United - Manchester City
-<span class="t">17:00</span></a>
-<ul>
+            <a href="https://futbolandres.icu/espn6.html" class="btn-watch">
+              ▶ Ver Canal
+            </a>
 
-<li class="subitem1"><a href="https://polocruz88.pages.dev/espn1" target="_top">ESPN<span>Calidad 720p</span></a></li>
-<li class="subitem1"><a href="https://polocruz88.pages.dev/universo" target="_top">Universo<span>Calidad 720p</span></a></li>
-<li class="subitem1"><a href="https://polocruz88.pages.dev/telemundo" target="_top">Telemundo<span>Calidad 720p</span></a></li>
+          </div>
+        </div>
 
+        <!-- CARD -->
 
-</ul>
-</li>
+        <div class="card">
+          <div class="card-body">
 
-<li class="NCAA"><a href="#">
-Futbol Americano: Illinois Fighting Illin - North Carolina Tar Heels
-<span class="t">17:30</span></a>
-<ul>
+            <div class="logo-wrap">
+              <img src="img/win.png" alt="ESPN 7">
+            </div>
 
+            <div class="channel-name">
+              ESPN 7
+            </div>
 
-<li class="subitem1"><a href="https://polocruz88.pages.dev/espn2mx" target="_top">ESPN 2 MX<span>Calidad 720p</span></a></li>
-<li class="subitem1"><a href="https://polocruz88.pages.dev/tsn2" target="_top">TSN 2<span>Calidad 720p</span></a></li>
+            <a href="https://futbolandres.icu/espn7.html" class="btn-watch">
+              ▶ Ver Canal
+            </a>
 
+          </div>
+        </div>
 
+ <!-- CARD -->
 
-</ul>
-</li>
+        <div class="card">
+          <div class="card-body">
 
-<li class="NFL"><a href="#">
-NFL: Bengals - Colts
-<span class="t">18:30</span></a>
-<ul>
+            <div class="logo-wrap">
+              <img src="img/win.png" alt="ESPN Deportes">
+            </div>
 
-<li class="subitem1"><a href="https://polocruz88.pages.dev/espn2" target="_top">ESPN 2<span>Calidad 720p</span></a></li>
-<li class="subitem1"><a href="https://polocruz88.pages.dev/espndeportes" target="_top">ESPN Deportes<span>Calidad 720p</span></a></li>
-<li class="subitem1"><a href="https://polocruz88.pages.dev/espn1nl" target="_top">ESPN 1 NL<span>Calidad 720p</span></a></li>
-<li class="subitem1"><a href="https://polocruz88.pages.dev/tsn5" target="_top">TSN 5<span>Calidad 720p</span></a></li>
+            <div class="channel-name">
+              ESPN Deportes
+            </div>
 
+            <a href="https://futbolandres.icu/espndeportes.html" class="btn-watch">
+              ▶ Ver Canal
+            </a>
 
-</ul>
-</li>
+          </div>
+        </div>
 
-<li class="NBA"><a href="#">
-NBA: Indiana Pacers - Utah Jazz
-<span class="t">19:00</span></a>
-<ul>
+ <!-- CARD -->
 
+        <div class="card">
+          <div class="card-body">
 
-<li class="subitem1"><a href="https://polocruz88.pages.dev/espn1mx" target="_top">ESPN MX<span>Calidad 720p</span></a></li>
+            <div class="logo-wrap">
+              <img src="img/win.png" alt="ESPN Premium">
+            </div>
 
+            <div class="channel-name">
+              ESPN Premium
+            </div>
 
+            <a href="https://futbolandres.icu/espnpremium.html" class="btn-watch">
+              ▶ Ver Canal
+            </a>
 
-</ul>
-</li>
+          </div>
+        </div>
 
-<li class="NCAA"><a href="#">
-Futbol Americano: Marshall Thundering Herd - Central Michuigan Chippewas
-<span class="t">19:30</span></a>
-<ul>
+ <!-- CARD -->
 
+        <div class="card">
+          <div class="card-body">
 
-<li class="subitem1"><a href="https://polocruz88.pages.dev/espn3mx" target="_top">ESPN 3 MX<span>Calidad 720p</span></a></li>
+            <div class="logo-wrap">
+              <img src="img/win.png" alt="FOX Sports">
+            </div>
 
+            <div class="channel-name">
+              FOX Sports
+            </div>
 
+            <a href="https://futbolandres.icu/fox1.html" class="btn-watch">
+              ▶ Ver Canal
+            </a>
 
-</ul>
-</li>
+          </div>
+        </div>
 
-<li class="NHL"><a href="#">
-NHL: Lighting - Panthers
-<span class="t">20:00</span></a>
-<ul>
+ <!-- CARD -->
 
+        <div class="card">
+          <div class="card-body">
 
-<li class="subitem1"><a href="https://polocruz88.pages.dev/espn2nl" target="_top">ESPN 2 NL<span>Calidad 720p</span></a></li>
+            <div class="logo-wrap">
+              <img src="img/win.png" alt="FOX Sports 2">
+            </div>
 
+            <div class="channel-name">
+              FOX Sports 2
+            </div>
 
+            <a href="https://futbolandres.icu/fox2.html" class="btn-watch">
+              ▶ Ver Canal
+            </a>
 
-</ul>
-</li>
+          </div>
+        </div>
 
-<li class="NCAA"><a href="#">
-Futbol Americano: Minnesota Golden Gophers - UCF Kinghts
-<span class="t">21:30</span></a>
-<ul>
+ <!-- CARD -->
 
+        <div class="card">
+          <div class="card-body">
 
-<li class="subitem1"><a href="https://polocruz88.pages.dev/espn2mx" target="_top">ESPN 2 MX<span>Calidad 720p</span></a></li>
-<li class="subitem1"><a href="https://polocruz88.pages.dev/tsn2" target="_top">TSN 2<span>Calidad 720p</span></a></li>
+            <div class="logo-wrap">
+              <img src="img/win.png" alt="FOX Sports 3">
+            </div>
 
+            <div class="channel-name">
+             FOX Sports 3
+            </div>
 
+            <a href="https://futbolandres.icu/fox3.html" class="btn-watch">
+              ▶ Ver Canal
+            </a>
 
-</ul>
-</li>
+          </div>
+        </div>
 
-<li class="NFL"><a href="#">
-NFL:Commanders - Vikings
-<span class="t">22:00</span></a>
-<ul>
+ <!-- CARD -->
 
-<li class="subitem1"><a href="https://polocruz88.pages.dev/espn2" target="_top">ESPN 2<span>Calidad 720p</span></a></li>
-<li class="subitem1"><a href="https://polocruz88.pages.dev/espndeportes" target="_top">ESPN Deportes<span>Calidad 720p</span></a></li>
-<li class="subitem1"><a href="https://polocruz88.pages.dev/tsn5" target="_top">TSN 5<span>Calidad 720p</span></a></li>
+        <div class="card">
+          <div class="card-body">
 
+            <div class="logo-wrap">
+              <img src="img/win.png" alt="FOX Deportes">
+            </div>
 
+            <div class="channel-name">
+              FOX Deportes
+            </div>
 
-</ul>
-</li>
+            <a href="https://futbolandres.icu/foxdeportes.html" class="btn-watch">
+              ▶ Ver Canal
+            </a>
 
-<li class="NBA"><a href="#">
-NBA: Deotroit Pistons - Chicago Bulls
-<span class="t">22:00</span></a>
-<ul>
+          </div>
+        </div>
+ <!-- CARD -->
 
+        <div class="card">
+          <div class="card-body">
 
-<li class="subitem1"><a href="https://polocruz88.pages.dev/espn1mx" target="_top">ESPN MX<span>Calidad 720p</span></a></li>
+            <div class="logo-wrap">
+              <img src="img/win.png" alt="DSports">
+            </div>
 
+            <div class="channel-name">
+              DSports
+            </div>
 
+            <a href="https://futbolandres.icu/dsports.html" class="btn-watch">
+              ▶ Ver Canal
+            </a>
 
-</ul>
-</li>
+          </div>
+        </div>
 
+ <!-- CARD -->
 
-<li class="NBA"><a href="#">
-NBA: Memphis Grizzlies - LA Clippers
-<span class="t">00:30</span></a>
-<ul>
+        <div class="card">
+          <div class="card-body">
 
+            <div class="logo-wrap">
+              <img src="img/win.png" alt="DSports 2">
+            </div>
 
-<li class="subitem1"><a href="https://polocruz88.pages.dev/espn1mx" target="_top">ESPN MX<span>Calidad 720p</span></a></li>
+            <div class="channel-name">
+              DSports
+            </div>
 
+            <a href="https://futbolandres.icu/dsports2.html" class="btn-watch">
+              ▶ Ver Canal
+            </a>
 
+          </div>
+        </div>
 
-</ul>
-</li>
+ <!-- CARD -->
 
+        <div class="card">
+          <div class="card-body">
 
+            <div class="logo-wrap">
+              <img src="img/win.png" alt="DSports Plus">
+            </div>
 
+            <div class="channel-name">
+              DSports Plus
+            </div>
 
-</ul>
-</li>
+            <a href="https://futbolandres.icu/dsportsplus.html" class="btn-watch">
+              ▶ Ver Canal
+            </a>
 
+          </div>
+        </div>
 
+ <!-- CARD -->
 
+        <div class="card">
+          <div class="card-body">
 
-	
-<script type="text/javascript">
-	$(function() {
-	
-	 var menu_ul = $('.menu > li > ul'),
-	 menu_a = $('.menu > li > a');
-	 
-	 menu_ul.hide();
-	 
-	 menu_a.click(function(e) {
-	 e.preventDefault();
-	 if(!$(this).hasClass('active')) {
-	 menu_a.removeClass('active');
-	 menu_ul.filter(':visible').slideUp('fast');
-	 $(this).addClass('active').next().stop(true,true).slideDown('fast');
-	 } else {
-	 $(this).removeClass('active');
-	 $(this).next().stop(true,true).slideUp('fast');
-	 }
-	 });
-	
-	});
-</script>
+            <div class="logo-wrap">
+              <img src="img/win.png" alt="Win Plus">
+            </div>
 
+            <div class="channel-name">
+              Win Plus
+            </div>
 
-<br>
+            <a href="https://futbolandres.icu/winplus.html" class="btn-watch">
+              ▶ Ver Canal
+            </a>
 
-</div>
+          </div>
+        </div>
+
+ <!-- CARD -->
+
+        <div class="card">
+          <div class="card-body">
+
+            <div class="logo-wrap">
+              <img src="img/win.png" alt="Win Sports">
+            </div>
+
+            <div class="channel-name">
+              Win Sports
+            </div>
+
+            <a href="https://futbolandres.icu/winsports.html" class="btn-watch">
+              ▶ Ver Canal
+            </a>
+
+          </div>
+        </div>
+
+ <!-- CARD -->
+
+        <div class="card">
+          <div class="card-body">
+
+            <div class="logo-wrap">
+              <img src="img/win.png" alt="Liga1MAX">
+            </div>
+
+            <div class="channel-name">
+              Liga1MAX
+            </div>
+
+            <a href="https://futbolandres.icu/ligamax.html" class="btn-watch">
+              ▶ Ver Canal
+            </a>
+
+          </div>
+        </div>
+
+        <!-- CARD -->
+
+<!-- CARD -->
+
+        <div class="card">
+          <div class="card-body">
+
+            <div class="logo-wrap">
+              <img src="img/win.png" alt="TyC Sports">
+            </div>
+
+            <div class="channel-name">
+              TyC Sports
+            </div>
+
+            <a href="https://futbolandres.icu/tyc.html" class="btn-watch">
+              ▶ Ver Canal
+            </a>
+
+          </div>
+        </div>
+
+<!-- CARD -->
+
+        <div class="card">
+          <div class="card-body">
+
+            <div class="logo-wrap">
+              <img src="img/win.png" alt="TNT Chile">
+            </div>
+
+            <div class="channel-name">
+              TNT Chile
+            </div>
+
+            <a href="https://futbolandres.icu/tntchi.html" class="btn-watch">
+              ▶ Ver Canal
+            </a>
+
+          </div>
+        </div>
+
+<!-- CARD -->
+
+        <div class="card">
+          <div class="card-body">
+
+            <div class="logo-wrap">
+              <img src="img/win.png" alt="UNIVERSO">
+            </div>
+
+            <div class="channel-name">
+              UNIVERSO
+            </div>
+
+            <a href="https://futbolandres.icu/universo.html" class="btn-watch">
+              ▶ Ver Canal
+            </a>
+
+          </div>
+        </div>
+
+<!-- CARD -->
+
+        <div class="card">
+          <div class="card-body">
+
+            <div class="logo-wrap">
+              <img src="img/win.png" alt="Telemundo">
+            </div>
+
+            <div class="channel-name">
+              Telemundo
+            </div>
+
+            <a href="https://futbolandres.icu/telemundo.html" class="btn-watch">
+              ▶ Ver Canal
+            </a>
+
+          </div>
+        </div>
+
+<!-- CARD -->
+
+        <div class="card">
+          <div class="card-body">
+
+            <div class="logo-wrap">
+              <img src="img/win.png" alt="TUDN">
+            </div>
+
+            <div class="channel-name">
+              TUDN
+            </div>
+
+            <a href="https://futbolandres.icu/tdn.html" class="btn-watch">
+              ▶ Ver Canal
+            </a>
+
+          </div>
+        </div>
+
+<!-- CARD -->
+
+        <div class="card">
+          <div class="card-body">
+
+            <div class="logo-wrap">
+              <img src="img/win.png" alt="Canal 5 MX">
+            </div>
+
+            <div class="channel-name">
+              Canal 5 MX
+            </div>
+
+            <a href="https://futbolandres.icu/canal5mx.html" class="btn-watch">
+              ▶ Ver Canal
+            </a>
+
+          </div>
+        </div>
+
+<!-- CARD -->
+
+        <div class="card">
+          <div class="card-body">
+
+            <div class="logo-wrap">
+              <img src="img/win.png" alt="Azteca 7">
+            </div>
+
+            <div class="channel-name">
+              Azteca 7
+            </div>
+
+            <a href="https://futbolandres.icu/azteca7.html" class="btn-watch">
+              ▶ Ver Canal
+            </a>
+
+          </div>
+        </div>
+
+
+
+<!-- CARD -->
+
+        <div class="card">
+          <div class="card-body">
+
+            <div class="logo-wrap">
+              <img src="img/starplus.png" alt="TNT Argentina">
+            </div>
+
+            <div class="channel-name">
+              TNT Argentina
+            </div>
+
+            <a href="https://futbolandres.icu/tntargg.html" class="btn-watch">
+              ▶ Ver Canal
+            </a>
+
+          </div>
+        </div>
+
+      </div>
+
+    </section>
+
+  </div>
+
+</main>
+
+<!-- FOOTER -->
+
+<footer>
+  <span>FútbolANDRESTV</span> © Todos los derechos reservados.
+</footer>
+
 <script>
-function myFunction() {
-  var x = document.getElementById("myTopnav");
-  if (x.className === "topnav") {
-    x.className += " responsive";
-  } else {
-    x.className = "topnav";
-  }
+
+function updateClock(){
+
+  const now = new Date();
+
+  const h = String(now.getHours()).padStart(2,'0');
+  const m = String(now.getMinutes()).padStart(2,'0');
+  const s = String(now.getSeconds()).padStart(2,'0');
+
+  document.getElementById('clock').textContent =
+  `${h}:${m}:${s}`;
+
 }
+
+/*  */
+
+document.getElementById('clock-zone').textContent =
+'Hora Local';
+
+updateClock();
+
+setInterval(updateClock,1000);
+
 </script>
-
-
-<!-- POP -->
-
-
-<script>(function(s){s.dataset.zone='12522193',s.src='https://al5sm.com/tag.min.js'})([document.documentElement, document.body].filter(Boolean).pop().appendChild(document.createElement('script')))</script>
-
 
 </body>
 </html>
